@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">apptintuc</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_detail_student">DetailStudentActivity</string>
+    <string name="title_activity_lazy_column">LazyColumnActivity</string>
+</resources>
